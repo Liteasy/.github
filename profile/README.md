@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-liteasyclaw.com-0B1B33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://liteasyclaw.com)
+[![Website](https://img.shields.io/badge/Website-liteasyclaw.com-0B1B33?style=for-the-badge&logo=googlechrome&logoColor=white)](https://staging.liteasyclaw.com/)
 [![Community](https://img.shields.io/badge/Community-Forum-1E5B8F?style=for-the-badge&logo=discourse&logoColor=white)](https://community.staging.liteasyclaw.com/)
 [![License](https://img.shields.io/badge/License-MPL--2.0-2E8B57?style=for-the-badge)](https://github.com/Liteasy/liteasy-app/blob/main/LICENSE)
 
@@ -97,7 +97,7 @@ flowchart LR
   architecture rules, local-only development workflow and verification gates.
 - 🔐 **Security issue?** Please report it privately following
   [`SECURITY.md`](https://github.com/Liteasy/liteasy-app/blob/main/SECURITY.md).
-- 💬 **Want to try Liteasy?** Visit [liteasyclaw.com](https://liteasyclaw.com) or join the
+- 💬 **Want to try Liteasy?** Visit [staging.liteasyclaw.com](https://staging.liteasyclaw.com/) or join the
   [community forum](https://community.staging.liteasyclaw.com/).
 
 ## Maintainers
